@@ -1,0 +1,15 @@
+Model,F1_Score,ROC_AUC,Precision,Recall,Accuracy,Baseline_F1,Delta_F1,Pct_Improvement
+Step 0 — Baseline (LogReg intern),0.1882,0.7212,0.5,0.1159,0.846,0.1882,0.0,0.0
+Step 1 — Stratified Split,0.2824,0.7621,0.6667,0.1791,0.8638,0.1882,+0.0942,+50.1
+Step 2 — Median Imputation,0.3059,0.7634,0.7222,0.194,0.8683,0.1882,+0.0235,+8.3
+Step 3 — Feature Scaling + LR Iterations,0.4167,0.8601,0.6897,0.2985,0.875,0.1882,+0.1108,+36.2
+Step 4 — class_weight=balanced,0.5405,0.8764,0.4237,0.7463,0.8103,0.1882,+0.1238,+29.7
+Step 5 — Categorical Features,0.5684,0.9093,0.439,0.806,0.817,0.1882,+0.0279,+5.2
+Step 6 — Basic Feature Engineering,0.5806,0.9017,0.4538,0.806,0.8259,0.1882,+0.0122,+2.1
+Step 7 — Log-Transforms (regression),0.5682,0.9003,0.4587,0.7463,0.8304,0.1882,-0.0124,-2.1
+Step 8 — Advanced Feature Engineering,0.6067,0.911,0.4865,0.806,0.8438,0.1882,+0.0385,+6.8
+Step 9 — Random Forest (300 trees),0.6364,0.9028,0.6462,0.6269,0.8929,0.1882,+0.0297,+4.9
+Step 10 — XGBoost default (regression),0.592,0.9185,0.6379,0.5522,0.8862,0.1882,-0.0444,-7.0
+Step 11 — XGBoost RandomizedSearchCV,0.6323,0.9144,0.5568,0.7313,0.8728,0.1882,+0.0403,+6.8
+Step 12 — LightGBM GridSearchCV BEST,0.6667,0.9211,0.6351,0.7015,0.8951,0.1882,+0.0344,+5.4
+Step 13 — Feature Selection (regression),0.6316,0.9174,0.5647,0.7164,0.875,0.1882,-0.0351,-5.3
